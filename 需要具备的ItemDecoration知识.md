@@ -28,8 +28,6 @@
 2.在真实的itemview上覆盖了矩形框。
 3.当矩形框距上下左右的偏移量不为零时，就有了间隙，从而露出下面的背景色。
 ```
-如下图
-![图片](https://img-blog.csdn.net/20170413203629296?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvYnJpYmx1ZQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 ## 2.如何自定义分割线？
 - 用onDraw()
 
